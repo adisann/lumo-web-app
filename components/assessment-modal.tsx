@@ -57,9 +57,9 @@ export function AssessmentModal({ isOpen, onOpenChange }: AssessmentModalProps) 
 
     const getResult = () => {
         const score = calculateScore();
-        if (score <= 2) return { level: "Low Risk", color: "text-success", message: "Anda memiliki kontrol yang baik, namun tetaplah waspada. Lumo dapat membantu menjaga kesehatan mental Anda." };
-        if (score <= 4) return { level: "Moderate Risk", color: "text-secondary", message: "Tanda-tanda awal kecanduan mulai terlihat. Lumo dapat mencegah hal ini berkembang lebih jauh." };
-        return { level: "High Risk", color: "text-primary", message: "Pola perilaku ini berisiko tinggi. Kami sangat menyarankan intervensi Lumo untuk membantu pemulihan Anda." };
+        if (score <= 2) return { level: "Low Risk", color: "text-success", message: "Anda memiliki kontrol yang baik, namun tetaplah waspada. Reliv dapat membantu menjaga kesehatan mental Anda." };
+        if (score <= 4) return { level: "Moderate Risk", color: "text-secondary", message: "Tanda-tanda awal kecanduan mulai terlihat. Reliv dapat mencegah hal ini berkembang lebih jauh." };
+        return { level: "High Risk", color: "text-primary", message: "Pola perilaku ini berisiko tinggi. Kami sangat menyarankan intervensi Reliv untuk membantu pemulihan Anda." };
     };
 
     const resetQuiz = () => {
@@ -155,7 +155,7 @@ export function AssessmentModal({ isOpen, onOpenChange }: AssessmentModalProps) 
                                         onClick={() => onOpenChange(false)}
                                     // In real app, this would lead to sign up / checkout
                                     >
-                                        Dapatkan Solusi Lumo
+                                        Dapatkan Solusi Reliv
                                         <ChevronRight className="ml-2 w-5 h-5" />
                                     </Button>
                                     <Button
