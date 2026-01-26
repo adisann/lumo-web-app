@@ -8,8 +8,8 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 const outfit = Outfit({ subsets: ["latin"], variable: "--font-outfit" });
 
 export const metadata: Metadata = {
-    title: "Lumo - Neuro-Biometric Recovery",
-    description: "Digital Therapeutics for Addiction Recovery",
+    title: "Reliv - AI-Powered Recovery Assistant",
+    description: "Digital Therapeutics for Addiction Recovery powered by AI Coach and CBT",
 };
 
 export default function RootLayout({

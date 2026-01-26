@@ -6,23 +6,23 @@ import { MoveRight } from "lucide-react";
 const steps = [
     {
         number: "01",
-        title: "Pakai Lumo Band",
-        description: "Kenakan gelang pintar yang nyaman. Ia akan diam-diam menjaga fisiologis kamu 24/7.",
+        title: "Download & Daftar",
+        description: "Install aplikasi Reliv dan buat akun. Semua data tersimpan aman dan privasi terjamin.",
     },
     {
         number: "02",
-        title: "Deteksi Otomatis",
-        description: "Saat jantung berdebar atau keringat dingin (tanda craving), Lumo Band mengirim sinyal ke App.",
+        title: "Self-Assessment",
+        description: "Jawab beberapa pertanyaan singkat agar Reliv bisa memahami kondisi dan kebutuhanmu.",
     },
     {
         number: "03",
-        title: "Intervensi Kilat",
-        description: "App langsung kasih 'Panic Button' atau ajakan napas sebelum kamu sempat relapse.",
+        title: "AI Monitoring",
+        description: "Check-in harian, tracking mood, dan dapatkan intervensi personal saat kamu butuh.",
     },
     {
         number: "04",
         title: "Reboot & Recover",
-        description: "Bangun streak baru, mainkan mini games, dan rayakan kemenangan kecil setiap hari.",
+        description: "Bangun streak baru, mainkan mini games CBT, dan rayakan kemenangan kecil setiap hari.",
     },
 ];
 
@@ -32,10 +32,10 @@ export function HowItWorks() {
             <div className="container mx-auto px-4">
                 <div className="text-center mb-16">
                     <h2 className="text-3xl md:text-5xl font-bold text-foreground mb-6">
-                        Cara Kerja <span className="text-primary">Lumo</span>
+                        Cara Kerja <span className="text-primary">Reliv</span>
                     </h2>
                     <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-                        Sederhana tapi canggih. Integrasi hardware dan software yang bekerja otomatis untuk melindungi kamu.
+                        Sederhana tapi canggih. Aplikasi pintar yang bekerja otomatis untuk melindungimu kapan saja.
                     </p>
                 </div>
 

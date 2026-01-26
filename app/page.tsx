@@ -1,6 +1,5 @@
 import { Navbar } from "@/components/navbar";
 import { Hero } from "@/components/hero";
-import { Solution } from "@/components/solution";
 import { Features } from "@/components/features";
 import { HowItWorks } from "@/components/how-it-works";
 import { Assessment } from "@/components/assessment";
@@ -13,7 +12,6 @@ export default function Home() {
             <Hero />
             <Features />
             <HowItWorks />
-            <Solution />
             <Assessment />
             <Footer />
         </main>

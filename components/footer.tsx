@@ -4,9 +4,9 @@ export function Footer() {
             <div className="container mx-auto px-4">
                 <div className="flex flex-col md:flex-row justify-between items-center gap-8">
                     <div className="text-center md:text-left">
-                        <span className="text-2xl font-bold text-foreground mb-2 block">Lumo</span>
+                        <span className="text-2xl font-bold text-foreground mb-2 block">Reliv</span>
                         <p className="text-muted-foreground text-sm max-w-xs">
-                            Your partner in reclaiming control and building a healthier future through neuro-biometric science.
+                            Your partner in reclaiming control and building a healthier future through AI-powered digital therapy.
                         </p>
                     </div>
 
@@ -17,7 +17,7 @@ export function Footer() {
                     </div>
                 </div>
                 <div className="mt-12 text-center text-xs text-muted-foreground/60">
-                    © {new Date().getFullYear()} Lumo Digital Therapeutics. All rights reserved.
+                    © {new Date().getFullYear()} Reliv Digital Therapeutics. All rights reserved.
                 </div>
             </div>
         </footer>

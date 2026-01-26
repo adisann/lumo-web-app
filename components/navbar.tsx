@@ -29,7 +29,6 @@ export function Navbar() {
     const navLinks = [
         { name: "Features", href: "#features" },
         { name: "How it Works", href: "#how-it-works" },
-        { name: "Ecosystem", href: "#solution" },
     ];
 
     return (
@@ -47,14 +46,14 @@ export function Navbar() {
                     <Link href="/" className="flex items-center gap-3 group">
                         <div className="relative w-10 h-10 transition-transform duration-300 group-hover:scale-110">
                             <Image
-                                src="/Logo.png"
-                                alt="Lumo Logo"
+                                src="/reliv_logo.png"
+                                alt="Reliv Logo"
                                 fill
                                 className="object-contain"
                             />
                         </div>
                         <span className="text-2xl font-bold text-foreground tracking-tight">
-                            Lumo
+                            Reliv
                         </span>
                     </Link>
 

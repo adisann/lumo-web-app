@@ -10,8 +10,7 @@ import {
     Users,
     Smile,
     Gamepad2,
-    Brain,
-    Timer
+    Brain
 } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 
@@ -64,7 +63,6 @@ const subFeatures = [
     { icon: BarChart3, text: "Statistik 'Waktu Diselamatkan'" },
     { icon: Brain, text: "Motivasi Harian Personal" },
     { icon: Users, text: "Komunitas 100% Anonim" },
-    { icon: Timer, text: "Koneksi Gelang Pintar Deteksi Detak Jantung" },
 ];
 
 export function Features() {
@@ -79,7 +77,7 @@ export function Features() {
                         Fitur yang Mengerti <span className="text-primary">Perjuanganmu</span>
                     </h2>
                     <p className="text-muted-foreground text-lg">
-                        Didesain tidak seperti aplikasi kesehatan biasa. Lumo adalah teman perjalanan yang asik, suportif, dan nggak membosankan.
+                        Didesain tidak seperti aplikasi kesehatan biasa. Reliv adalah teman perjalanan yang asik, suportif, dan nggak membosankan.
                     </p>
                 </div>
 
@@ -125,7 +123,7 @@ export function Features() {
                 </motion.div>
 
                 {/* Sub Features / Quick List */}
-                <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div className="flex flex-wrap justify-center gap-4">
                     {subFeatures.map((item, index) => (
                         <motion.div
                             key={index}
@@ -133,7 +131,7 @@ export function Features() {
                             whileInView={{ opacity: 1, scale: 1 }}
                             viewport={{ once: true }}
                             transition={{ delay: index * 0.1 }}
-                            className="flex flex-col items-center text-center p-4 rounded-xl bg-muted/30 border border-transparent hover:border-primary/20 hover:bg-muted/50 transition-all duration-300"
+                            className="flex flex-col items-center text-center p-4 rounded-xl bg-muted/30 border border-transparent hover:border-primary/20 hover:bg-muted/50 transition-all duration-300 w-full sm:w-[calc(50%-1rem)] md:w-[calc(33.33%-1rem)] max-w-[300px]"
                         >
                             <item.icon className="w-8 h-8 text-muted-foreground mb-3 group-hover:text-primary" />
                             <span className="text-sm font-medium text-foreground">{item.text}</span>

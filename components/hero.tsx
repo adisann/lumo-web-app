@@ -29,13 +29,13 @@ export function Hero() {
                     <h1 className="text-4xl md:text-5xl lg:text-7xl font-bold leading-tight tracking-tight text-foreground">
                         Pulihkan Kendali Diri dengan{" "}
                         <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">
-                            Neuro-Biometrik
+                            AI Coach
                         </span>{" "}
-                        Adaptif.
+                        Personal.
                     </h1>
 
                     <p className="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto lg:mx-0 leading-relaxed">
-                        Hentikan siklus perilaku impulsif dengan bantuan pemantauan biometrik real-time dan intervensi berbasis AI. Scientific. Safe. Personal.
+                        Hentikan siklus perilaku impulsif dengan bantuan AI Coach yang memahami perjalananmu. Didukung terapi kognitif perilaku (CBT) yang dipersonalisasi.
                     </p>
 
                     <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
@@ -72,14 +72,14 @@ export function Hero() {
 
                         {/* Product Image */}
                         <Image
-                            src="/ui_devices_products.png"
-                            alt="Lumo App and Devices Ecosystem"
+                            src="/other_ui.png"
+                            alt="Reliv App Ecosystem"
                             fill
                             className="object-contain drop-shadow-2xl"
                             priority
                         />
 
-                        {/* Floating Badges */}
+                        {/* Floating Badge */}
                         <motion.div
                             initial={{ opacity: 0, x: -20 }}
                             animate={{ opacity: 1, x: 0 }}
@@ -90,8 +90,8 @@ export function Hero() {
                                 <Activity size={20} />
                             </div>
                             <div>
-                                <p className="text-xs text-muted-foreground">Heart Rate Variability</p>
-                                <p className="text-sm font-bold text-foreground">Optimized</p>
+                                <p className="text-xs text-muted-foreground">Daily Check-in</p>
+                                <p className="text-sm font-bold text-foreground">Streak Active ✨</p>
                             </div>
                         </motion.div>
                     </motion.div>
