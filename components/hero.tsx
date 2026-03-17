@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { motion } from "framer-motion";
 import { ArrowRight, Activity } from "lucide-react";
@@ -8,9 +9,23 @@ import { ArrowRight, Activity } from "lucide-react";
 export function Hero() {
     return (
         <section className="relative min-h-screen flex items-center justify-center pt-32 pb-12 overflow-hidden bg-background">
-            {/* Background Blobs - Adjusted for Light Mode */}
-            <div className="absolute top-[-20%] right-[-10%] w-[600px] h-[600px] bg-primary/10 dark:bg-primary/20 rounded-full blur-[120px] pointer-events-none" />
-            <div className="absolute bottom-[-10%] left-[-10%] w-[500px] h-[500px] bg-secondary/10 dark:bg-secondary/10 rounded-full blur-[100px] pointer-events-none" />
+            {/* Dynamic Background Blobs */}
+            <motion.div 
+                animate={{ 
+                    scale: [1, 1.1, 1],
+                    rotate: [0, 90, 0],
+                }}
+                transition={{ duration: 20, repeat: Infinity, ease: "linear" }}
+                className="absolute top-[-20%] right-[-10%] w-[600px] h-[600px] bg-primary/20 dark:bg-primary/30 rounded-[40%_60%_70%_30%_/_40%_50%_60%_50%] blur-[100px] md:blur-[120px] pointer-events-none mix-blend-multiply dark:mix-blend-screen" 
+            />
+            <motion.div 
+                animate={{ 
+                    scale: [1, 1.2, 1],
+                    rotate: [0, -90, 0],
+                }}
+                transition={{ duration: 25, repeat: Infinity, ease: "linear" }}
+                className="absolute bottom-[-10%] left-[-10%] w-[500px] h-[500px] bg-secondary/20 dark:bg-secondary/20 rounded-[60%_40%_30%_70%_/_60%_30%_70%_40%] blur-[80px] md:blur-[100px] pointer-events-none mix-blend-multiply dark:mix-blend-screen" 
+            />
 
             <div className="container mx-auto px-4 grid lg:grid-cols-2 gap-12 items-center relative z-10">
 
@@ -21,14 +36,14 @@ export function Hero() {
                     transition={{ duration: 0.8, ease: "easeOut" }}
                     className="space-y-8 text-center lg:text-left"
                 >
-                    <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-secondary/10 border border-secondary/20 backdrop-blur-sm">
-                        <Activity size={16} className="text-secondary-foreground" />
-                        <span className="text-sm font-medium text-secondary-foreground">AI-Powered Recovery Assistant</span>
+                    <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-secondary/10 border border-secondary/20 dark:border-secondary/40 backdrop-blur-md shadow-sm">
+                        <Activity size={16} className="text-secondary-foreground dark:text-white" />
+                        <span className="text-sm font-medium text-secondary-foreground dark:text-white">AI-Powered Recovery Assistant</span>
                     </div>
 
                     <h1 className="text-4xl md:text-5xl lg:text-7xl font-bold leading-tight tracking-tight text-foreground">
                         Pulihkan Kendali Diri dengan{" "}
-                        <span className="text-transparent bg-clip-text bg-gradient-to-r from-primary to-secondary">
+                        <span className="gradient-text">
                             AI Coach
                         </span>{" "}
                         Personal.
@@ -39,17 +54,25 @@ export function Hero() {
                     </p>
 
                     <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
-                        <Button size="lg" className="h-14 px-8 rounded-full text-lg shadow-lg shadow-primary/25">
-                            Mulai Perjalanan Pemulihan
-                            <ArrowRight className="ml-2 h-5 w-5" />
+                        <Button 
+                            size="lg" 
+                            className="h-14 px-8 rounded-full text-lg shadow-lg shadow-primary/25 hover:shadow-primary/40 hover:-translate-y-0.5 transition-all focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 ring-offset-background" 
+                            asChild
+                        >
+                            <Link href="/assessment">
+                                Mulai Perjalanan Pemulihan
+                                <ArrowRight className="ml-2 h-5 w-5" />
+                            </Link>
                         </Button>
                         <Button
                             variant="outline"
                             size="lg"
-                            className="h-14 px-8 rounded-full text-lg border-primary/20 text-foreground hover:bg-primary/5"
-                            onClick={() => document.getElementById("assessment")?.scrollIntoView({ behavior: "smooth" })}
+                            className="h-14 px-8 rounded-full text-lg border-primary/20 text-foreground hover:bg-primary/5 hover:-translate-y-0.5 transition-all focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 ring-offset-background"
+                            asChild
                         >
-                            Cek Tingkat Risiko (Free)
+                             <Link href="/how-it-works">
+                                Cek Mode Demo
+                             </Link>
                         </Button>
                     </div>
                 </motion.div>
@@ -73,21 +96,20 @@ export function Hero() {
                         {/* Product Image */}
                         <Image
                             src="/other_ui.png"
-                            alt="Reliv App Ecosystem"
+                            alt="Lumif App Ecosystem"
                             fill
                             className="object-contain drop-shadow-2xl"
                             priority
                         />
 
-                        {/* Floating Badge */}
                         <motion.div
                             initial={{ opacity: 0, x: -20 }}
                             animate={{ opacity: 1, x: 0 }}
                             transition={{ delay: 1, duration: 0.6 }}
-                            className="absolute -bottom-6 -left-6 bg-card/80 backdrop-blur-md border border-border p-4 rounded-2xl shadow-xl flex items-center gap-3 hover:scale-105 transition-transform"
+                            className="absolute -bottom-6 -left-6 glass-card p-4 rounded-3xl flex items-center gap-4 hover:scale-105 transition-transform"
                         >
-                            <div className="w-10 h-10 rounded-full bg-success/20 flex items-center justify-center text-success animate-pulse">
-                                <Activity size={20} />
+                            <div className="w-12 h-12 rounded-full bg-success/20 flex items-center justify-center text-success animate-pulse shrink-0">
+                                <Activity size={24} />
                             </div>
                             <div>
                                 <p className="text-xs text-muted-foreground">Daily Check-in</p>

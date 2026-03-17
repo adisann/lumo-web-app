@@ -7,12 +7,12 @@ const steps = [
     {
         number: "01",
         title: "Download & Daftar",
-        description: "Install aplikasi Reliv dan buat akun. Semua data tersimpan aman dan privasi terjamin.",
+        description: "Install aplikasi Lumif dan buat akun. Semua data tersimpan aman dan privasi terjamin.",
     },
     {
         number: "02",
         title: "Self-Assessment",
-        description: "Jawab beberapa pertanyaan singkat agar Reliv bisa memahami kondisi dan kebutuhanmu.",
+        description: "Jawab beberapa pertanyaan singkat agar Lumif bisa memahami kondisi dan kebutuhanmu.",
     },
     {
         number: "03",
@@ -32,7 +32,7 @@ export function HowItWorks() {
             <div className="container mx-auto px-4">
                 <div className="text-center mb-16">
                     <h2 className="text-3xl md:text-5xl font-bold text-foreground mb-6">
-                        Cara Kerja <span className="text-primary">Reliv</span>
+                        Cara Kerja <span className="text-primary">Lumif</span>
                     </h2>
                     <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
                         Sederhana tapi canggih. Aplikasi pintar yang bekerja otomatis untuk melindungimu kapan saja.

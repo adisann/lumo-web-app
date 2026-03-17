@@ -2,7 +2,8 @@ import { Navbar } from "@/components/navbar";
 import { Hero } from "@/components/hero";
 import { Features } from "@/components/features";
 import { HowItWorks } from "@/components/how-it-works";
-import { Assessment } from "@/components/assessment";
+import { CtaAssessment } from "@/components/cta-assessment";
+import { FaqSection } from "@/components/faq-section";
 import { Footer } from "@/components/footer";
 
 export default function Home() {
@@ -12,7 +13,8 @@ export default function Home() {
             <Hero />
             <Features />
             <HowItWorks />
-            <Assessment />
+            <CtaAssessment />
+            <FaqSection />
             <Footer />
         </main>
     );

@@ -46,14 +46,14 @@ export function Navbar() {
                     <Link href="/" className="flex items-center gap-3 group">
                         <div className="relative w-10 h-10 transition-transform duration-300 group-hover:scale-110">
                             <Image
-                                src="/reliv_logo.png"
-                                alt="Reliv Logo"
+                                src="/lumif_logo.png"
+                                alt="Lumif Logo"
                                 fill
                                 className="object-contain"
                             />
                         </div>
                         <span className="text-2xl font-bold text-foreground tracking-tight">
-                            Reliv
+                            Lumif
                         </span>
                     </Link>
 
@@ -81,13 +81,11 @@ export function Navbar() {
                         <Button
                             variant="default"
                             className="rounded-full bg-primary hover:bg-primary/90 text-white font-semibold shadow-lg shadow-primary/20"
-                            onClick={() => {
-                                // Determine logic: Scroll to section as requested to open modal from there, 
-                                // OR open modal directly. User req: "assessmentnya kan ada di navbar, nah nanti ke section, dari section ada klik lagi itu baru buka modal baru"
-                                document.getElementById("assessment")?.scrollIntoView({ behavior: "smooth" });
-                            }}
+                            asChild
                         >
-                            Take Assessment
+                            <Link href="/assessment">
+                                Take Assessment
+                            </Link>
                         </Button>
                     </div>
 
@@ -132,12 +130,12 @@ export function Navbar() {
                                 <Button
                                     size="lg"
                                     className="w-full rounded-full bg-primary hover:bg-primary/90 text-white font-semibold"
-                                    onClick={() => {
-                                        setIsMobileMenuOpen(false);
-                                        document.getElementById("assessment")?.scrollIntoView({ behavior: "smooth" });
-                                    }}
+                                    onClick={() => setIsMobileMenuOpen(false)}
+                                    asChild
                                 >
-                                    Take Assessment
+                                    <Link href="/assessment">
+                                        Take Assessment
+                                    </Link>
                                 </Button>
                             </div>
                         </motion.div>

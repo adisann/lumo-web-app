@@ -54,6 +54,18 @@ const config: Config = {
                 success: {
                     DEFAULT: "#2D936C",
                     foreground: "#ffffff",
+                },
+                'accent-orange': {
+                    DEFAULT: "#FF8200",
+                    foreground: "#ffffff",
+                },
+                'accent-yellow': {
+                    DEFAULT: "#EDBF45",
+                    foreground: "#071013",
+                },
+                dark: {
+                    DEFAULT: "#071013",
+                    foreground: "#ffffff",
                 }
             },
             borderRadius: {

@@ -1,28 +1,24 @@
 import type { Metadata } from "next";
-import { Inter, Outfit } from "next/font/google";
+import { DM_Sans, Plus_Jakarta_Sans } from "next/font/google";
 import "./globals.css";
 import { cn } from "@/lib/utils";
 import { ThemeProvider } from "@/components/theme-provider";
+import { GeistSans } from 'geist/font/sans';
 
-const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
-const outfit = Outfit({ subsets: ["latin"], variable: "--font-outfit" });
-
-export const metadata: Metadata = {
-    title: "Reliv - AI-Powered Recovery Assistant",
-    description: "Digital Therapeutics for Addiction Recovery powered by AI Coach and CBT",
-};
-
+const geist = GeistSans;
+const plusJakartaSans = Plus_Jakarta_Sans({ subsets: ["latin"], variable: "--font-plus-jakarta-sans" });
+const dmSans = DM_Sans({ subsets: ["latin"], variable: "--font-dm-sans" });
 export default function RootLayout({
     children,
 }: Readonly<{
     children: React.ReactNode;
 }>) {
     return (
-        <html lang="en" suppressHydrationWarning>
+        <html lang="en" suppressHydrationWarning className={cn("font-sans", geist.variable)}>
             <body className={cn(
                 "min-h-screen bg-background font-sans antialiased",
-                inter.variable,
-                outfit.variable
+                plusJakartaSans.variable,
+                dmSans.variable
             )}>
                 <ThemeProvider
                     attribute="class"

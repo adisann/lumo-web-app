@@ -68,8 +68,23 @@ const subFeatures = [
 export function Features() {
     return (
         <section id="features" className="py-24 bg-background relative overflow-hidden">
-            {/* Background Decoration */}
-            <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-primary/5 rounded-full blur-[100px] -z-10" />
+            {/* Dynamic Animated Background Decoration */}
+            <motion.div 
+                animate={{ 
+                    scale: [1, 1.05, 1],
+                    rotate: [0, 45, 0],
+                }}
+                transition={{ duration: 30, repeat: Infinity, ease: "linear" }}
+                className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] md:w-[800px] md:h-[800px] bg-primary/10 dark:bg-primary/5 rounded-[40%_60%_70%_30%_/_40%_50%_60%_50%] blur-[80px] md:blur-[120px] -z-10 mix-blend-multiply dark:mix-blend-screen" 
+            />
+            <motion.div 
+                animate={{ 
+                    scale: [1, 1.1, 1],
+                    rotate: [0, -45, 0],
+                }}
+                transition={{ duration: 25, repeat: Infinity, ease: "linear" }}
+                className="absolute top-1/4 right-0 w-[400px] h-[400px] bg-secondary/10 dark:bg-secondary/5 rounded-[60%_40%_30%_70%_/_60%_30%_70%_40%] blur-[80px] md:blur-[100px] -z-10 mix-blend-multiply dark:mix-blend-screen" 
+            />
 
             <div className="container mx-auto px-4">
                 <div className="text-center max-w-3xl mx-auto mb-16">
@@ -77,7 +92,7 @@ export function Features() {
                         Fitur yang Mengerti <span className="text-primary">Perjuanganmu</span>
                     </h2>
                     <p className="text-muted-foreground text-lg">
-                        Didesain tidak seperti aplikasi kesehatan biasa. Reliv adalah teman perjalanan yang asik, suportif, dan nggak membosankan.
+                        Didesain tidak seperti aplikasi kesehatan biasa. Lumif adalah teman perjalanan yang asik, suportif, dan nggak membosankan.
                     </p>
                 </div>
 
@@ -105,7 +120,7 @@ export function Features() {
                                 visible: { opacity: 1, y: 0, transition: { duration: 0.5 } }
                             }}
                         >
-                            <Card className="h-full border-border hover:border-primary/50 transition-all duration-300 hover:shadow-xl hover:-translate-y-1 bg-card/50 backdrop-blur-sm group">
+                            <Card className="h-full border-border hover:border-primary/50 transition-all duration-300 hover:shadow-2xl hover:shadow-primary/5 hover:-translate-y-2 glass-card group cursor-default">
                                 <CardHeader>
                                     <div className={`w-12 h-12 rounded-xl ${feature.bgColor} ${feature.color} flex items-center justify-center mb-4 group-hover:scale-110 transition-transform duration-300`}>
                                         <feature.icon size={24} />
@@ -131,7 +146,7 @@ export function Features() {
                             whileInView={{ opacity: 1, scale: 1 }}
                             viewport={{ once: true }}
                             transition={{ delay: index * 0.1 }}
-                            className="flex flex-col items-center text-center p-4 rounded-xl bg-muted/30 border border-transparent hover:border-primary/20 hover:bg-muted/50 transition-all duration-300 w-full sm:w-[calc(50%-1rem)] md:w-[calc(33.33%-1rem)] max-w-[300px]"
+                            className="flex flex-col items-center text-center p-4 rounded-xl glass-card border border-transparent hover:border-primary/30 transition-all duration-300 w-full sm:w-[calc(50%-1rem)] md:w-[calc(33.33%-1rem)] max-w-[300px] group cursor-default hover:shadow-lg hover:-translate-y-1"
                         >
                             <item.icon className="w-8 h-8 text-muted-foreground mb-3 group-hover:text-primary" />
                             <span className="text-sm font-medium text-foreground">{item.text}</span>
